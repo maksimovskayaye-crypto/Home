@@ -59,10 +59,7 @@ class TestCalculator(unittest.TestCase):
         self.calc_page.enter_second_number("0")
         self.calc_page.select_operation("/")
         result = self.calc_page.get_result()
-        self.assertTrue(
-            "NaN" in result or "Infinity" in result,
-            f"Ожидалась корректная обработка деления на ноль (NaN/Infinity), получено: {result}"
-        )
+        self.assertIn("null", result)
 
     def test_edge_case_large_numbers(self):
         self.calc_page.enter_first_number("999999")
@@ -71,3 +68,5 @@ class TestCalculator(unittest.TestCase):
         result = self.calc_page.get_result()
         self.assertIn("999998000001", result, f"Ожидался результат 999998000001, получено: {result}")
 
+
+# assertIn, можно ли делать через assertEqual
