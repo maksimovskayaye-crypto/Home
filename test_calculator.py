@@ -23,3 +23,8 @@ class TestCalculator(unittest.TestCase):
     def test_power(self):
         self.assertEqual(self.calc.power(2, 3), 8)
 
+    def test_sqrt(self):
+        self.assertEqual(self.calc.sqrt(16), 4)
+        with self.assertRaises(ValueError):
+            self.calc.sqrt(-9)
+
