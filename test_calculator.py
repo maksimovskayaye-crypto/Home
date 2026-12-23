@@ -28,3 +28,8 @@ class TestCalculator(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.calc.sqrt(-9)
 
+    def test_factorial(self):
+        self.assertEqual(self.calc.factorial(5), 120)
+        with self.assertRaises(ValueError):
+            self.calc.factorial(-3)
+
