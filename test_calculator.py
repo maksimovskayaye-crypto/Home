@@ -15,3 +15,8 @@ class TestCalculator(unittest.TestCase):
     def test_multipy(self):
         self.assertEqual(self.calc.multiply(3, 4), 12)
 
+    def test_divide(self):
+        self.assertEqual(self.calc.divide(10, 2), 5)
+        with self.assertRaises(ValueError):
+            self.calc.divide(10, 0)
+
