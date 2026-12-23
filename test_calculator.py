@@ -20,3 +20,6 @@ class TestCalculator(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.calc.divide(10, 0)
 
+    def test_power(self):
+        self.assertEqual(self.calc.power(2, 3), 8)
+
