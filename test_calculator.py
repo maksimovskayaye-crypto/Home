@@ -33,3 +33,6 @@ class TestCalculator(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.calc.factorial(-3)
 
+    def test_sin(self):
+        self.assertAlmostEqual(self.calc.sin(math.pi / 2), 1.0)
+
