@@ -24,4 +24,13 @@ class Calculator:
         if a < 0 or not isinstance(a, int):
             raise ValueError("число должно быть положительным")
         return math.factorial(a)
+    def log(self, a: float, b: float = math.e) -> float:
+        if a <= 0:
+            raise ValueError("число должно быть положительным")
+        return math.log(a, b)
+    def sin(self, a: float) -> float:
+        return math.sin(a)
+    def cos(self, a: float) -> float:
+        return math.cos(a)
+
 
