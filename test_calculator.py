@@ -36,3 +36,5 @@ class TestCalculator(unittest.TestCase):
     def test_sin(self):
         self.assertAlmostEqual(self.calc.sin(math.pi / 2), 1.0)
 
+    def test_cos(self):
+        self.assertAlmostEqual(self.calc.cos(0), 1.0)
